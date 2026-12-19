@@ -196,7 +196,5 @@ Feedstock Maintainers
 =====================
 
 * [@jourdain](https://github.com/jourdain/)
-
-
-<!-- dummy commit to enable rerendering -->
+* [@willdunklin](https://github.com/willdunklin/)
 
